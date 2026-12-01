@@ -52,3 +52,4 @@ for item in fronteira:
 proximo = fronteira.pop(0)
 print()
 print('Próximo nó a expandir:', proximo[2], 'com f =', proximo[0])
+
