@@ -56,4 +56,5 @@ for rodada in [1, 2, 3]:
     mostrar_fronteira(fronteira)
     print('   explorados:', sorted(explorados))
     print()
-#No terminal, aparece IndexError: pop from empty list, tentei pesquisar, mas não porque aparece e nem como corrigir.
+# No terminal, aparece IndexError: pop from empty list, tentei pesquisar, mas não porque aparece e nem como corrigir, tentei tirar o 0, 
+#colocar 1, mas não foi.
